@@ -7,6 +7,11 @@ author_profile: true
 
 ## Selected Publications ([Full List of Publications](http://airlab.cau.ac.kr/publications/international-publications))
 -----
+**Temporal Evidence Structuring for Long-Video Question Answering**       
+  JungKyoo Shin and Eunwoo Kim        
+  *AAAI Conference on Artificial Intelligence (**AAAI**)*, Feb. 2027.
+
+-----
 **Rethinking the Test-Time Prompt Tuning Objective from the Perspective of Calibration**       
   Jungwon Choi, Hyeonseo Jang, Kibok Lee, and Eunwoo Kim       
   *IEEE/CVF Winter Conference on Applications of Computer Vision (**WACV**)*, Jan. 2027. 
