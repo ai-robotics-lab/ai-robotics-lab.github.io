@@ -4,6 +4,7 @@ title: "News"
 permalink: /news/
 author_profile: true
 ---
+* [12/2026] A paper on long-video QA is accepted to **AAAI 2027**.
 * [10/2026] A paper on VLA model adaptation is accepted to **IEEE RA-L**.
 * [10/2026] A paper on test-time prompt tuning is accepted to **WACV 2027**.
 * [09/2026] A paper on action-incremental learning is accepted to **CVIU**.
