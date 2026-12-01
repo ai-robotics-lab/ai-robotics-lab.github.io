@@ -41,6 +41,3 @@ Since 2026, our lab (formerly Vision & Learning Lab) has been actively conductin
 * [03/2025] A paper on efficient continual learning is accepted to **Neural Networks**.
 * [02/2025] A paper on multi-modal learning is accepted to **CVPR 2025 (Highlight)**.
 * [01/2025] A paper on self-corrective robot task planning is accepted to **ICRA 2025**.
-* [10/2024] A paper on continual learning is accepted to **NeurIPS 2024** Workshop.
-* [06/2024] A paper on task planning based on LLMs is accepted to **IROS 2024**.
-* [04/2024] A paper on neural architecture search is accepted to **IEEE TIP**.
