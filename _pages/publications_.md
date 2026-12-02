@@ -23,7 +23,7 @@ author_profile: true
 
 -----
 [**Stake the Points: Structure-Faithful Instance Unlearning**](https://openaccess.thecvf.com/content/CVPR2026/html/Hong_Stake_the_Points_Structure-Faithful_Instance_Unlearning_CVPR_2026_paper.html)        
-  Kiseong Hong, JungKyoo Shin, and Eunwoo Kim        
+  Kiseong Hong, Jungkyoo Shin, and Eunwoo Kim        
   *IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**)*, Jun. 2026. [[Code](https://github.com/Kiseong0753/StructGuard)]
 
 -----
