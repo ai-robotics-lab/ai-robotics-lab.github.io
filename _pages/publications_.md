@@ -7,7 +7,7 @@ author_profile: true
 
 ## Selected Publications ([Full List of Publications](http://airlab.cau.ac.kr/publications/international-publications))
 -----
-**Temporal Evidence Structuring for Long-Video Question Answering**       
+[**Temporal Evidence Structuring for Long-Video Question Answering**](https://arxiv.org/abs/2612.21316)       
   Jungkyoo Shin and Eunwoo Kim        
   *AAAI Conference on Artificial Intelligence (**AAAI**)*, Feb. 2027.
 
