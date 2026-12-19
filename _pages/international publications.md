@@ -6,7 +6,7 @@ author_profile: true
 ---
 ## 2027
 -----
-**Temporal Evidence Structuring for Long-Video Question Answering**       
+[**Temporal Evidence Structuring for Long-Video Question Answering**](https://arxiv.org/abs/2612.21316)       
   Jungkyoo Shin and Eunwoo Kim        
   *AAAI Conference on Artificial Intelligence (**AAAI**)*, Feb. 2027.
 
