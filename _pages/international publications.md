@@ -11,7 +11,7 @@ author_profile: true
   *AAAI Conference on Artificial Intelligence (**AAAI**)*, Feb. 2027.
 
 -----
-[**Rethinking the Test-Time Prompt Tuning Objective from the Perspective of Calibration**](https://arxiv.org/abs/2608.30230)       
+[**Rethinking the Test-Time Prompt Tuning Objective from the Perspective of Calibration**](https://openaccess.thecvf.com/content/WACV2027/html/Choi_Rethinking_the_Test-Time_Prompt_Tuning_Objective_from_the_Perspective_of_WACV_2027_paper.html)       
   Jungwon Choi, Hyeonseo Jang, Kibok Lee, and Eunwoo Kim       
   *IEEE/CVF Winter Conference on Applications of Computer Vision (**WACV**)*, Jan. 2027. 
 
