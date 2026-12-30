@@ -18,7 +18,7 @@ author_profile: true
 <img src='/images/nrf-lifelong2.png' width="270" align="left" style="margin-right:50px">
 
    This projects develops methods for lifelong learning that enables robots 
-   to leverage foundational knowledge and continuously adapt to new tasks, domains, and sensory modalities over time.  <br><br>    
+   to leverage foundational knowledge and continuously adapt to new tasks, domains, and sensory modalities over time.  <br>    
    
 -----
 **Socially-Aligned and Trustworthy Robot Learning**
@@ -40,7 +40,7 @@ author_profile: true
 <img src='/images/h2.png' width="270" align="left" style="margin-right:50px">       
        
    This project develops an algorithm that explores optimal models 
-   and parameters of prerequisite learning tasks suitable for new learning situations. <br><br> 
+   and parameters of prerequisite learning tasks suitable for new learning situations. <br><br><br> 
    
 -----
 **Learning Transferable Task Knowledge and Planner for Service Robots**
