@@ -52,7 +52,7 @@ Eunwoo Kim is an associate professor in the School of Computer Science and Engin
 
 **Technical Program Committee Member or Reviewer**
 * CVPR, ICCV, ECCV, WACV, NeurIPS, ICLR, ICML, AAAI, ICRA, IROS, RSS, CoRL
-* IEEE TNNLS, IEEE TIP, IEEE TRO, IEEE JSTSP, Pattern Recognition, Neural Networks
+* IEEE TPAMI, IEEE TNNLS, IEEE TIP, IEEE TRO, IEEE JSTSP, Pattern Recognition, Neural Networks
 
 
 ## Teaching
